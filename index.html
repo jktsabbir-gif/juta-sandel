@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juta Sandel</title>
+
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <div class="logo-area">
+      <img src="image/brand logo.png">
+      <h1>Juta Sandel</h1>
+    </div>
+
+    <div class="cart-area" onclick="openCart()">
+      🛒 CART <span id="cart-count">0</span>
+    </div>
+
+  </header>
+
+
+
+  <!-- BANNER -->
+   <div class="container">
+
+  <section class="banner-section">
+
+    <div class="slider">
+      <img id="slide-image"
+      src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop">
+    </div>
+
+    <div class="banner">
+      <img src="image/Gemini_Generated_Image_jl2a60jl2a60jl2a.png">
+    </div>
+
+  </section>
+
+
+
+  <!-- BRAND NAVIGATION -->
+
+  <section class="brands">
+
+    <div class="brand" onclick="showBrand('loto')">
+      <img src="image/Loto/Lotto-logo.png">
+    </div>
+
+    <div class="brand" onclick="showBrand('apex')">
+      <img src="image/Apex/logo.png">
+    </div>
+
+    <div class="brand" onclick="showBrand('bata')">
+      <img src="image/Bata/Bata-India.jpg">
+    </div>
+
+    <div class="brand" onclick="showBrand('local')">
+      <img src="image/local/local.png">
+    </div>
+
+  </section>
+
+
+
+  <!-- PRODUCTS -->
+
+  <section class="products" id="product-container">
+
+  </section>
+
+
+
+  <!-- CART SIDEBAR -->
+
+ 
+<div class="cart-sidebar" id="cart-sidebar">
+
+  <div class="cart-header">
+    <h2>Your Cart</h2>
+    <span onclick="closeCart()">✖</span>
+  </div>
+
+
+
+  <!-- CART ITEMS -->
+  <div id="cart-items"></div>
+
+
+
+  <!-- ORDER FORM -->
+  <div class="order-form" style="display:none;">
+
+    <input type="text"
+    id="customer-name"
+    placeholder="Your Name">
+
+    <input type="text"
+    id="customer-phone"
+    placeholder="Phone Number">
+
+    <input type="email"
+    id="customer-email"
+    placeholder="Email Address">
+
+    <button class="order-btn"
+    onclick="sendOrder()">
+      Order Now
+    </button>
+
+  </div>
+
+</div>
+</div>
+
+<footer class="footer">
+
+  <div class="footer-left">
+    <h3>Md Saifur Rahman Sabbir</h3>
+  </div>
+
+  <div class="footer-right">
+    <p>Contact Us: 01856609788</p>
+  </div>
+
+</footer>
+<script src="JS/loto.js"></script>
+<script src="JS/apex.js"></script>
+<script src="JS/bata.js"></script>
+<script src="JS/local.js"></script>
+
+
+<script src="JS/script.js"></script>
+
+<!-- EMAIL JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+  emailjs.init("aF6iRoZ9vHgGQxlwH");
+</script>
+</body>
+</html>
