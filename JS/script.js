@@ -88,11 +88,6 @@ function showBrand(brandName){
 }
 
 
-
-// ============================
-// CART SYSTEM
-// ============================
-
 let cartCount = 0;
 let cartItems = [];
 
@@ -118,11 +113,6 @@ function addToCart(productName){
   renderCart();
 }
 
-
-
-// ============================
-// RENDER CART
-// ============================
 function renderCart(){
 
   const box = document.getElementById("cart-items");
@@ -181,11 +171,6 @@ function renderCart(){
 }
 
 
-
-// ============================
-// REMOVE ITEM
-// ============================
-
 function removeItem(index){
 
   cartItems.splice(index, 1);
@@ -198,11 +183,6 @@ function removeItem(index){
 }
 
 
-
-// ============================
-// CART OPEN / CLOSE
-// ============================
-
 function openCart(){
   document.getElementById("cart-sidebar").classList.add("active");
 }
@@ -212,10 +192,6 @@ function closeCart(){
 }
 
 
-
-// ============================
-// DEFAULT LOAD
-// ============================
 
 showBrand("loto");
 
